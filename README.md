@@ -53,3 +53,4 @@ API available at: `http://localhost:8000/api/`
 
 **Time Limit**: 1 hour (30 minutes extra max)  
 **Goal**: Demonstrate senior Python development skills through clean, efficient code
+# django-starter
